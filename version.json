@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "downloadUrl": "https://github.com/PC-Softwares-Hub/Dumper/releases/download/v1.0/FireHawk.Panels.Dumper_Secure.zip",
-  "sha256": "REPLACE_WITH_SHA256_OF_THE_NEW_ZIP",
-  "releaseNotes": "v1.1 update."
+  "version": "1.0",
+  "downloadUrl": "https://github.com/PC-Softwares-Hub/FireHawk-Panel/releases/download/v1.0/External.exe",
+  "sha256": "REPLACE_WITH_FINAL_EXE_SHA256",
+  "releaseNotes": "New build available."
 }
